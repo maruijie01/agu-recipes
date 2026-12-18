@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "name": "阿古的轻食日记 · 食材菜谱",
+  "short_name": "阿古菜谱",
+  "lang": "zh-CN",
+  "display": "standalone",
+  "theme_color": "#fbfaf5",
+  "background_color": "#faf9f4",
+  "description": "输入食材查找菜谱、简明做法和原视频。非官方整理。",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
